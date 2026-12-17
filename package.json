@@ -1,0 +1,8 @@
+{
+  "name": "piyasa-takip",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Altın, döviz ve BIST takip sitesi (Vercel)",
+  "engines": { "node": ">=18" }
+}
